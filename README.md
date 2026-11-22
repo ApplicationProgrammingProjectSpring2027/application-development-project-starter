@@ -12,7 +12,7 @@
 
 ## Getting started
 
-1. A team member creates a repository from this template using **Use this template** on GitHub. Choose the visibility required by your course and give teammates and instructors access as needed.
+1. Follow the [student setup guide](docs/student-setup.md) to create your team's repository and GitHub project board.
 2. Update this README and the documents below. Replace or remove examples and prompts that do not apply.
 3. Agree on a workflow, create initial issues, and start implementing the project.
 4. As the project evolves, add setup, run, and test instructions below so another person can reproduce your work.
@@ -20,6 +20,7 @@
 ## Project documents
 
 - [Team working agreement](docs/team-agreement.md)
+- [Student setup guide](docs/student-setup.md)
 - [Project plan](docs/project-plan.md)
 - [Requirements](docs/requirements.md)
 - [Architecture and decisions](docs/architecture.md)

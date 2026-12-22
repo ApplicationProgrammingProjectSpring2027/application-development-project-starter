@@ -61,3 +61,9 @@ Ask a teammate to review your PR, and review a teammate's PR in return. For the 
 ## 6. Merge
 
 After the discussion is resolved and the status check passes, merge your PR into your fork's `main` branch. If a status check is unavailable, tell your instructor rather than treating it as a passing check.
+
+
+I would like to learn more about building accessible web applications with responsive and intuitive interfaces. 
+
+I am also interested in creating a small project tracker that helps teams organize tasks, deadlines, and progress.
+
